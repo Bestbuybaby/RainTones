@@ -1,0 +1,8 @@
+{
+  "name": "Rain Tones",
+  "description": "An generative ambient music instrument driven by the motion of rain video footage.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
